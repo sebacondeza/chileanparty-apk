@@ -1,7 +1,7 @@
 {
-  "numero": 3,
-  "nombre": "prueba 3",
-  "novedades": "",
-  "parche": null,
+  "numero": 4,
+  "nombre": "prueba 4",
+  "novedades": "Faldas, ponchos y abrigos más livianos para el teléfono.",
+  "parche": {"base": 3, "url": "https://raw.githubusercontent.com/sebacondeza/chileanparty-apk/main/parches/4.pck", "sha256": "20b4d1fb48ccf2fa465af354a829a36c3d701166f2b5f7c835e220bdc43cca31", "bytes": 57460},
   "apk": {"url": "https://github.com/sebacondeza/chileanparty-apk/releases/latest/download/ChileanParty.apk", "bytes": 1117077420}
 }
