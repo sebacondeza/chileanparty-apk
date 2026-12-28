@@ -1,12 +1,12 @@
 {
-  "numero": 10,
-  "nombre": "prueba 10",
-  "novedades": "Tablero nuevo: la mina Chuquicamata, con tronadura al fondo del rajo. Pista nueva: Kart Valdiviano, con sol, lluvia y noche. Giroscopio: mueve el teléfono para mover la cámara en 12 minijuegos (se apaga con un botón). También se arreglan las calles sin suelo del kart de Algarrobo.",
+  "numero": 11,
+  "nombre": "prueba 11",
+  "novedades": "Minijuego nuevo: La última micro, arriba de la 357. Pistas de kart de Concepción y Santiago rehechas, y una canción para cada pista. Pasos que suenan según el suelo en los tres tableros. En la mina, el trompo y la chinchilla caen al tajo. Vuelven los diálogos de las visitas del tablero, y con un control la A entra y la B vuelve en los menús. El kart dobla mejor con teclado y se arregla el VS de PokeBox.",
   "parche": {
     "base": 8,
-    "url": "https://raw.githubusercontent.com/sebacondeza/chileanparty-apk/main/parches/10.pck",
-    "sha256": "862a0baa98d7935d8c9bf515dd8d728baa3db57e90435729b4d1505d440ad9e1",
-    "bytes": 66279504
+    "url": "https://raw.githubusercontent.com/sebacondeza/chileanparty-apk/main/parches/11.pck",
+    "sha256": "ae0846ba8ec2f70bf0dd78361504a5b27deb11ebfde0e7e77cd0317619737900",
+    "bytes": 88860824
   },
   "apk": {
     "url": "https://github.com/sebacondeza/chileanparty-apk/releases/latest/download/ChileanParty.apk",
