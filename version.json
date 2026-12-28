@@ -1,12 +1,12 @@
 {
-  "numero": 11,
-  "nombre": "prueba 11",
-  "novedades": "Minijuego nuevo: La última micro, arriba de la 357. Pistas de kart de Concepción y Santiago rehechas, y una canción para cada pista. Pasos que suenan según el suelo en los tres tableros. En la mina, el trompo y la chinchilla caen al tajo. Vuelven los diálogos de las visitas del tablero, y con un control la A entra y la B vuelve en los menús. El kart dobla mejor con teclado y se arregla el VS de PokeBox.",
+  "numero": 12,
+  "nombre": "prueba 12",
+  "novedades": "Dos minijuegos nuevos: Regata en el Calle-Calle, de a dos por bote, con olas, volcadas y lobos marinos, y Terremoto en el súper, donde llenas el carro mientras tiembla y tienes que alcanzar a pagar. La Regata trae su propia canción, y los eventos inesperados también tienen la suya.",
   "parche": {
     "base": 8,
-    "url": "https://raw.githubusercontent.com/sebacondeza/chileanparty-apk/main/parches/11.pck",
-    "sha256": "ae0846ba8ec2f70bf0dd78361504a5b27deb11ebfde0e7e77cd0317619737900",
-    "bytes": 88860824
+    "url": "https://raw.githubusercontent.com/sebacondeza/chileanparty-apk/main/parches/12.pck",
+    "sha256": "1430690ad18a3fbc6870f56ea03a7b17ff047d4f0c43d616537b71d72dbbb739",
+    "bytes": 92617580
   },
   "apk": {
     "url": "https://github.com/sebacondeza/chileanparty-apk/releases/latest/download/ChileanParty.apk",
