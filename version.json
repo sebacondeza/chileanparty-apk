@@ -1,6 +1,7 @@
 {
-  "numero": 8,
-  "nombre": "prueba 8",
-  "novedades": "Todo junto: cuerpos que caen de verdad, K.O. que se vuelve ceniza, cámara lenta en las balaceras, vibración, piso mojado y banano HD en Algarrobo, golf con cosas que se rompen, Carta pa' la Reina mejorada, vuelven el Chacal y Claudio Baile, y dibujo más liviano. Se baja completa y se instala encima.",
+  "numero": 9,
+  "nombre": "prueba 9",
+  "novedades": "Pista de kart de Algarrobo y karts que saltan y derrapan, ataques insignia en la Pelea, Guerra en tercera persona, sastrería nueva, gestos de cada personaje en La Pulenta y la Carta, pasto y árboles con viento, Gran Golf con mapa al azar, CPU más vivas y textos más cortos. También se arregla la mancha negra de la onda de golpe.",
+  "parche": {"base": 8, "url": "https://raw.githubusercontent.com/sebacondeza/chileanparty-apk/main/parches/9.pck", "sha256": "9ce050d5c41623a96fdca2d50bf87a60e893002aa48166d44bf937d79e2b6880", "bytes": 38433332},
   "apk": {"url": "https://github.com/sebacondeza/chileanparty-apk/releases/latest/download/ChileanParty.apk", "bytes": 1121384238}
 }
