@@ -1,7 +1,15 @@
 {
-  "numero": 9,
-  "nombre": "prueba 9",
-  "novedades": "Pista de kart de Algarrobo y karts que saltan y derrapan, ataques insignia en la Pelea, Guerra en tercera persona, sastrería nueva, gestos de cada personaje en La Pulenta y la Carta, pasto y árboles con viento, Gran Golf con mapa al azar, CPU más vivas y textos más cortos. También se arregla la mancha negra de la onda de golpe.",
-  "parche": {"base": 8, "url": "https://raw.githubusercontent.com/sebacondeza/chileanparty-apk/main/parches/9.pck", "sha256": "9ce050d5c41623a96fdca2d50bf87a60e893002aa48166d44bf937d79e2b6880", "bytes": 38433332},
-  "apk": {"url": "https://github.com/sebacondeza/chileanparty-apk/releases/latest/download/ChileanParty.apk", "bytes": 1121384238}
+  "numero": 10,
+  "nombre": "prueba 10",
+  "novedades": "Tablero nuevo: la mina Chuquicamata, con tronadura al fondo del rajo. Pista nueva: Kart Valdiviano, con sol, lluvia y noche. Giroscopio: mueve el teléfono para mover la cámara en 12 minijuegos (se apaga con un botón). También se arreglan las calles sin suelo del kart de Algarrobo.",
+  "parche": {
+    "base": 8,
+    "url": "https://raw.githubusercontent.com/sebacondeza/chileanparty-apk/main/parches/10.pck",
+    "sha256": "862a0baa98d7935d8c9bf515dd8d728baa3db57e90435729b4d1505d440ad9e1",
+    "bytes": 66279504
+  },
+  "apk": {
+    "url": "https://github.com/sebacondeza/chileanparty-apk/releases/latest/download/ChileanParty.apk",
+    "bytes": 1121384238
+  }
 }
