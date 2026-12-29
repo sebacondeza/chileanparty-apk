@@ -1,12 +1,12 @@
 {
-  "numero": 12,
-  "nombre": "prueba 12",
-  "novedades": "Dos minijuegos nuevos: Regata en el Calle-Calle, de a dos por bote, con olas, volcadas y lobos marinos, y Terremoto en el súper, donde llenas el carro mientras tiembla y tienes que alcanzar a pagar. La Regata trae su propia canción, y los eventos inesperados también tienen la suya.",
+  "numero": 13,
+  "nombre": "prueba 13",
+  "novedades": "Chuquicamata tiene la veta madre: al llegar al fondo eliges 1 de 3 rocas. Mecánicas propias en Algarrobo y Chuquicamata: K.O. distintos, escaleras que te hacen rodar y un lobo marino al que puedes tirarle un pescado. Voces y aplausos nuevos. Carta pa' la Reina con más ritmo y tus cartas sobre la mesa. En el teléfono, los botones de mantener ya no se sueltan solos y la interfaz de los minijuegos es más grande. Además: la cámara no atraviesa la tierra, el Pong dura 3 minutos como máximo y arreglos en La Pulenta y la premiación.",
   "parche": {
     "base": 8,
-    "url": "https://raw.githubusercontent.com/sebacondeza/chileanparty-apk/main/parches/12.pck",
-    "sha256": "1430690ad18a3fbc6870f56ea03a7b17ff047d4f0c43d616537b71d72dbbb739",
-    "bytes": 92617580
+    "url": "https://raw.githubusercontent.com/sebacondeza/chileanparty-apk/main/parches/13.pck",
+    "sha256": "6a8128e8871a9178f7b844a97b1098741d3cf27409715d805bfe6a8345810b57",
+    "bytes": 83500020
   },
   "apk": {
     "url": "https://github.com/sebacondeza/chileanparty-apk/releases/latest/download/ChileanParty.apk",
