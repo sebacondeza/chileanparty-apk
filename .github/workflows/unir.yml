@@ -1,4 +1,5 @@
-# Une las partes de la APK que llegan a la rama «subida», revisa que quedó idéntica y la deja como descarga (Release)
+# Une las partes de la APK y del parche que llegan a la rama «subida», revisa que quedaron idénticos y los deja como descarga (Release).
+# El parche (la actualización chica para quien ya tiene la app) va en el Release porque pasa de los 100 MB que acepta git por archivo.
 name: Unir APK
 on:
   push:
@@ -12,7 +13,7 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - run: cat partes/p.* > ChileanParty.apk && sha256sum -c suma.txt
-      - run: gh release create "$(cat nombre.txt)" ChileanParty.apk --target main --title "Chilean Party $(cat nombre.txt)" --notes "APK de prueba para Android (7 o más, 64 bits)."
+      - run: cat partes/p.* > ChileanParty.apk && cat parche/p.* > parche.pck && sha256sum -c suma.txt
+      - run: gh release create "$(cat nombre.txt)" ChileanParty.apk parche.pck --target main --title "Chilean Party $(cat nombre.txt)" --notes "APK de prueba para Android (7 o más, 64 bits). El archivo para instalar es ChileanParty.apk; parche.pck lo baja sola la app para actualizarse."
         env:
           GH_TOKEN: ${{ github.token }}
