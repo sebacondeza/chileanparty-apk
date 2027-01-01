@@ -1,12 +1,12 @@
 {
-  "numero": 15,
-  "nombre": "prueba 15",
-  "novedades": "Dos minijuegos nuevos: Carrera a la chilena, con apuestas, y A combo y patá. La última micro ahora también tiene la 102 de Valparaíso y la 80 Las Galaxias. En Leyendas se juntan huellitas para comprar mascotas. El juego mide tu equipo y elige solo los mejores gráficos. De noche la luz rebota en los tres tableros y el agua se mueve de verdad. Además: contorno de color para tu jugador y tamaño de la interfaz en Accesibilidad, menú de opciones ordenado, agarres nuevos en la Pelea, sonidos nuevos en la Batalla de aura, motores nuevos en los karts y muchos arreglos.",
+  "numero": 16,
+  "nombre": "prueba 16",
+  "novedades": "Presentación nueva en La Pulenta y Carta pa' la Reina, ojos de los personajes corregidos, el juego ya no se pega al caerse la torta y las orillas del golf no parpadean. Y todo lo de la prueba 15: dos minijuegos nuevos: Carrera a la chilena, con apuestas, y A combo y patá. La última micro ahora también tiene la 102 de Valparaíso y la 80 Las Galaxias. En Leyendas se juntan huellitas para comprar mascotas. El juego mide tu equipo y elige solo los mejores gráficos. De noche la luz rebota en los tres tableros y el agua se mueve de verdad. Además: contorno de color para tu jugador y tamaño de la interfaz en Accesibilidad, menú de opciones ordenado, agarres nuevos en la Pelea, sonidos nuevos en la Batalla de aura, motores nuevos en los karts y muchos arreglos.",
   "parche": {
     "base": 8,
-    "url": "https://github.com/sebacondeza/chileanparty-apk/releases/download/prueba15/parche.pck",
-    "sha256": "6ba54125e26ad26bb6afa96103fce1c04b7f448ec686158ecf2cfba85f6dabeb",
-    "bytes": 124853900
+    "url": "https://github.com/sebacondeza/chileanparty-apk/releases/download/prueba16/parche8.pck",
+    "sha256": "4e8c40d0abffddd7d014d494246abeb7dc4c6e324a982e0d9376bc1e3ec160fe",
+    "bytes": 159006120
   },
   "apk": {
     "url": "https://github.com/sebacondeza/chileanparty-apk/releases/latest/download/ChileanParty.apk",
@@ -15,15 +15,21 @@
   "parches": [
     {
       "base": 8,
-      "url": "https://github.com/sebacondeza/chileanparty-apk/releases/download/prueba15/parche.pck",
-      "sha256": "6ba54125e26ad26bb6afa96103fce1c04b7f448ec686158ecf2cfba85f6dabeb",
-      "bytes": 124853900
+      "url": "https://github.com/sebacondeza/chileanparty-apk/releases/download/prueba16/parche8.pck",
+      "sha256": "4e8c40d0abffddd7d014d494246abeb7dc4c6e324a982e0d9376bc1e3ec160fe",
+      "bytes": 159006120
     },
     {
       "base": 14,
-      "url": "https://github.com/sebacondeza/chileanparty-apk/releases/download/prueba15/parche14.pck",
-      "sha256": "439650840c81f8d8a5b9ac267ac7546f6fa43b9bff21c315038582b211dfb0dc",
-      "bytes": 54426824
+      "url": "https://github.com/sebacondeza/chileanparty-apk/releases/download/prueba16/parche14.pck",
+      "sha256": "645faff4215b997d44764bccd65e465e9aa8933cfe69bfe6cef93e736ad355e2",
+      "bytes": 89645444
+    },
+    {
+      "base": 15,
+      "url": "https://github.com/sebacondeza/chileanparty-apk/releases/download/prueba16/parche15.pck",
+      "sha256": "221c0b951fc04715bdcc9b797deeb65afeef1057c5faecf6376bd59e51757d05",
+      "bytes": 36447780
     }
   ]
 }
