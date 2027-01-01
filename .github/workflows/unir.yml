@@ -1,5 +1,6 @@
-# Une las partes de la APK y del parche que llegan a la rama «subida», revisa que quedaron idénticos y los deja como descarga (Release).
-# El parche (la actualización chica para quien ya tiene la app) va en el Release porque pasa de los 100 MB que acepta git por archivo.
+# Une las partes que llegan a la rama «subida», revisa que quedaron idénticas y las deja como descarga (Release).
+# partes/ es la APK completa. Si no viene, es una actualización chica: el Release lleva solo los parches y la última APK sigue siendo la de antes.
+# parches/<nombre>.NN son las partes de <nombre>.pck (van en el Release porque pueden pasar de los 100 MB que acepta git por archivo).
 name: Unir APK
 on:
   push:
@@ -13,7 +14,15 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - run: cat partes/p.* > ChileanParty.apk && cat parche/p.* > parche.pck && cat parche14/p.* > parche14.pck && sha256sum -c suma.txt
-      - run: gh release create "$(cat nombre.txt)" ChileanParty.apk parche.pck parche14.pck --target main --title "Chilean Party $(cat nombre.txt)" --notes "APK de prueba para Android (7 o más, 64 bits). El archivo para instalar es ChileanParty.apk; parche.pck y parche14.pck los baja sola la app para actualizarse."
+      - run: |
+          if [ -d partes ]; then cat partes/p.* > ChileanParty.apk; fi
+          for n in $(ls parches | sed 's/\.[0-9]*$//' | sort -u); do cat parches/$n.[0-9]* > $n.pck; done
+          sha256sum -c suma.txt
+      - run: |
+          if [ -f ChileanParty.apk ]; then
+            gh release create "$(cat nombre.txt)" ChileanParty.apk *.pck --target main --title "Chilean Party $(cat nombre.txt)" --notes "APK de prueba para Android (7 o más, 64 bits). El archivo para instalar es ChileanParty.apk; los .pck los baja sola la app para actualizarse."
+          else
+            gh release create "$(cat nombre.txt)" *.pck --latest=false --target main --title "Chilean Party $(cat nombre.txt) (actualización)" --notes "Esto lo baja sola la app para actualizarse. Para instalar el juego, usa la última versión completa."
+          fi
         env:
           GH_TOKEN: ${{ github.token }}
