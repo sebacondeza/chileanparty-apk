@@ -1,7 +1,35 @@
 {
-  "numero": 3,
-  "nombre": "prueba 3",
-  "novedades": "",
-  "parche": null,
-  "apk": {"url": "https://github.com/sebacondeza/chileanparty-apk/releases/latest/download/ChileanParty.apk", "bytes": 1117077420}
+  "numero": 17,
+  "nombre": "prueba 17",
+  "novedades": "La pelea contra King Egg estrena una subida nueva, más oscura, con práctica contra muñecos y CPU que pelean mejor. En línea con internet lento, tu personaje responde al tiro y los demás ya no van a saltos. Si se corta la conexión, la partida sigue pareja para todos. El anfitrión ahora maneja bien su kart. Los entrenadores de PokeBox caminan hasta su puesto. La invitación para tus amigos lleva a la página nueva. En línea todos necesitan la prueba 17. De la 16: presentación nueva en La Pulenta y Carta pa' la Reina y ojos de los personajes corregidos. De la 15: Carrera a la chilena, A combo y patá, dos micros nuevas, mascotas, gráficos que se eligen solos y luz y agua nuevas en los tableros.",
+  "parche": {
+    "base": 8,
+    "url": "https://github.com/sebacondeza/chileanparty-apk/releases/download/prueba17/parche8.pck",
+    "sha256": "ab16649e3f66e51b2209676f5ff32a012f43c6829cb368fcd634877e0eea1cb6",
+    "bytes": 171151712
+  },
+  "apk": {
+    "url": "https://github.com/sebacondeza/chileanparty-apk/releases/latest/download/ChileanParty.apk",
+    "bytes": 1260409762
+  },
+  "parches": [
+    {
+      "base": 8,
+      "url": "https://github.com/sebacondeza/chileanparty-apk/releases/download/prueba17/parche8.pck",
+      "sha256": "ab16649e3f66e51b2209676f5ff32a012f43c6829cb368fcd634877e0eea1cb6",
+      "bytes": 171151712
+    },
+    {
+      "base": 14,
+      "url": "https://github.com/sebacondeza/chileanparty-apk/releases/download/prueba17/parche14.pck",
+      "sha256": "0a1e9577be4079bd8495733316bd82bfbaf7c4b3fa4d58e616b3770ba7a47a3d",
+      "bytes": 101885460
+    },
+    {
+      "base": 15,
+      "url": "https://github.com/sebacondeza/chileanparty-apk/releases/download/prueba17/parche15.pck",
+      "sha256": "57e7d6e8a3525cb721d2a83538794382e89e4faa850ccca3af42daf3804226fd",
+      "bytes": 49007656
+    }
+  ]
 }
